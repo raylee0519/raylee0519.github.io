@@ -16,17 +16,17 @@ minimal_mistakes_skin    : "mint" # "air", "aqua", "contrast", "dark", "dirt", "
 
 # Site Settings
 locale                   : "en"
-title                    : "Jeong Woo Lee"
+title                    : "Jeongwoo Lee"
 title_separator          : "-"
 # subtitle                 : "" # site tagline that appears below site title in masthead
-name                     : "Jeong Woo Lee"
-description              : "Jeong Woo Lee's personal website"
+name                     : "Jeongwoo Lee"
+description              : "Jeongwoo Lee's personal website"
 url                      : "https://raylee0519.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
-masthead_title           : "Jeong Woo Lee" # overrides the website title displayed in the masthead, use " " for no title
+masthead_title           : "Jeongwoo Lee" # overrides the website title displayed in the masthead, use " " for no title
 # breadcrumbs            : false # true, false (default)
 words_per_minute         : 200
 comments:
@@ -97,15 +97,15 @@ analytics:
 
 # Site Author
 author:
-  name             : "Jeong Woo Lee"
+  name             : "Jeongwoo Lee"
   avatar           : "/assets/profile.png"
-  bio              : "Incoming M.C.S. student at UC Irvine · Undergraduate Research Assistant at ML-Lab, Dongguk University"
-  location         : "Seoul, Korea"
-  email            : "jwoolee0519@gmail.com"
+  bio              : "M.C.S. student at UC Irvine · Software & Machine Learning Engineering"
+  location         : "Irvine, CA"
+  email            : "leejw10@uci.edu"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      # url: "jwoolee0519@gmail.com"
+      # url: "leejw10@uci.edu"
     - label: "Github"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/raylee0519"
@@ -130,7 +130,7 @@ footer:
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      # url: jwoolee0519@gmail.com
+      # url: leejw10@uci.edu
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       # url:
